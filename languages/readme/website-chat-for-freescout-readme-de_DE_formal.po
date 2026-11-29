@@ -1,0 +1,328 @@
+# Translation of Plugins - Website Chat for FreeScout - Stable Readme (latest release) in German
+# This file is distributed under the same license as the Plugins - Website Chat for FreeScout - Stable Readme (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: +0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: de_DE_formal\n"
+"Project-Id-Version: Plugins - Website Chat for FreeScout - Stable Readme (latest release)\n"
+
+#. Short description.
+#, gp-priority: high
+msgid "Add a live chat bubble to your site. Visitor messages arrive in your FreeScout help desk."
+msgstr "Fügen Sie Ihrer Website einen Live-Chat-Button hinzu. Die Nachrichten der Besucher kommen in Ihrem FreeScout-Helpdesk an."
+
+#. Plugin name.
+#, gp-priority: high
+msgid "Website Chat for FreeScout"
+msgstr "Website Chat for FreeScout"
+
+#. Found in faq paragraph.
+msgid "Yes. In Settings → Website Chat for FreeScout, list the pages under \"Hide on pages\", one path per line, for example <code>/checkout/</code>. A line that ends in <code>*</code> hides the chat on every page below that path."
+msgstr "Ja. Tragen Sie unter Einstellungen → Website Chat for FreeScout im Feld „Auf folgenden Seiten ausblenden“ die Seiten ein, einen Pfad pro Zeile, zum Beispiel <code>/checkout/</code>. Eine Zeile, die auf <code>*</code> endet, blendet den Chat auf allen Seiten unterhalb dieses Pfads aus."
+
+#. Found in faq paragraph.
+msgid "The chat shows your away message. After the visitor's first message it asks an anonymous (not logged-in) visitor for an email address, so your reply can reach them, and the visitor answers or dismisses that before writing more. Without any working hours, the chat is treated as always open."
+msgstr "Der Chat zeigt Ihre Abwesenheitsnachricht. Nach der ersten Nachricht fragt er anonyme (nicht angemeldete) Besucher nach einer E-Mail-Adresse, damit Ihre Antwort sie erreicht. Der Besucher beantwortet oder schließt diese Frage, bevor er weiterschreibt. Sind keine Servicezeiten eingetragen, gilt der Chat als immer geöffnet."
+
+#. Found in faq paragraph.
+msgid "Almost never. The chat stores nothing in the browser until a visitor uses it: sends a message, continues a chat from an email link, or, when logged in with an existing conversation, opens the chat. The only cookie is a short-lived one set when a logged-in visitor logs out of your site. See the Privacy section for what the plugin stores and sends."
+msgstr "Fast nie. Der Chat speichert nichts im Browser, bis ein Besucher ihn benutzt: eine Nachricht sendet, einen Chat über den Link in einer E-Mail fortsetzt oder den Chat als angemeldeter Besucher mit einem bestehenden Gespräch öffnet. Das einzige Cookie ist ein kurzlebiges, das gesetzt wird, wenn sich ein angemeldeter Besucher von Ihrer Website abmeldet. Was das Plugin speichert und sendet, steht im Abschnitt „Datenschutz“."
+
+#. Found in faq paragraph.
+msgid "Yes. The chat loads in the visitor's browser and talks to FreeScout directly, so cached pages work like any other page. Page caches and optimization plugins that combine or delay scripts normally need no special setting."
+msgstr "Ja. Der Chat wird im Browser des Besuchers geladen und verbindet sich direkt mit FreeScout, daher funktionieren Seiten aus dem Cache wie alle anderen. Seiten-Caches und Optimierungs-Plugins, die Skripte zusammenfassen oder verzögert laden, brauchen normalerweise keine besondere Einstellung."
+
+#. Found in faq paragraph.
+msgid "Yes. The plugin is the chat window for your site. Conversations are stored and answered in your own FreeScout help desk with the Website Chat module installed. Without it, there is nobody to receive the messages."
+msgstr "Ja. Das Plugin ist das Chatfenster Ihrer Website. Die Gespräche werden in Ihrem eigenen FreeScout-Helpdesk gespeichert und beantwortet, in dem das Website-Chat-Modul installiert ist. Ohne diesen Helpdesk empfängt niemand die Nachrichten."
+
+#. Found in faq header.
+msgid "Can I hide the bubble on some pages?"
+msgstr "Kann ich den Chat-Button auf bestimmten Seiten ausblenden?"
+
+#. Found in faq header.
+msgid "What happens outside working hours?"
+msgstr "Was passiert außerhalb der Servicezeiten?"
+
+#. Found in faq header.
+msgid "Does it set cookies?"
+msgstr "Setzt das Plugin Cookies?"
+
+#. Found in faq header.
+msgid "Does it work with page caching?"
+msgstr "Funktioniert das Plugin mit Seiten-Caching?"
+
+#. Found in faq header.
+msgid "Do I need FreeScout?"
+msgstr "Brauche ich FreeScout?"
+
+#. Found in installation paragraph.
+msgid "The bubble appears on your site as soon as the FreeScout URL and the Site ID are saved."
+msgstr "Der Chat-Button erscheint auf Ihrer Website, sobald die FreeScout-URL und die Website-ID gespeichert sind."
+
+#. Found in installation paragraph.
+msgid "<strong>In WordPress</strong>"
+msgstr "<strong>In WordPress</strong>"
+
+#. Found in installation paragraph.
+msgid "<strong>In FreeScout</strong>"
+msgstr "<strong>In FreeScout</strong>"
+
+#. Found in installation list item.
+msgid "Click \"Test connection\" to check that WordPress can reach FreeScout and that the details match, then save."
+msgstr "Klicken Sie auf „Verbindung testen“, um zu prüfen, ob WordPress FreeScout erreicht und die Angaben übereinstimmen, und speichern Sie dann."
+
+#. Found in installation list item.
+msgid "Choose how the chat looks and when you are available."
+msgstr "Legen Sie fest, wie der Chat aussieht und wann Sie erreichbar sind."
+
+#. Found in installation list item.
+msgid "Enter the FreeScout URL, the Site ID and the secret."
+msgstr "Geben Sie die FreeScout-URL, die Website-ID und den geheimen Schlüssel ein."
+
+#. Found in installation list item.
+msgid "Open Settings → Website Chat for FreeScout."
+msgstr "Öffnen Sie Einstellungen → Website Chat for FreeScout."
+
+#. Found in installation list item.
+msgid "Install and activate the plugin: upload it to <code>/wp-content/plugins/website-chat-for-freescout</code>, or install it from the Plugins screen."
+msgstr "Installieren und aktivieren Sie das Plugin: Laden Sie es nach <code>/wp-content/plugins/website-chat-for-freescout</code> hoch oder installieren Sie es über die Ansicht „Plugins“."
+
+#. Found in installation list item.
+msgid "Copy the Site ID and the secret that FreeScout shows for it."
+msgstr "Kopieren Sie die Website-ID und den geheimen Schlüssel, die FreeScout dafür anzeigt."
+
+#. Found in installation list item.
+msgid "Open Manage → Website Chat and add your website."
+msgstr "Öffnen Sie Verwalten → Website-Chat und fügen Sie Ihre Website hinzu."
+
+#. Found in installation list item.
+msgid "Make sure the Website Chat module is installed and active."
+msgstr "Stellen Sie sicher, dass das Website-Chat-Modul installiert und aktiviert ist."
+
+#. Found in description paragraph.
+msgid "Under Settings → Privacy → Policy Guide, the plugin adds suggested text that describes the data above. Add how long your help desk keeps chat conversations. You can also show a link to your privacy policy inside the chat, in the plugin settings."
+msgstr "Unter Einstellungen → Datenschutz → Richtlinien-Leitfaden fügt das Plugin einen Textvorschlag hinzu, der die oben genannten Daten beschreibt. Ergänzen Sie, wie lange Ihr Helpdesk Chat-Gespräche aufbewahrt. In den Plugin-Einstellungen können Sie außerdem einen Link zu Ihrer Datenschutzerklärung im Chat anzeigen lassen."
+
+#. Found in description paragraph.
+msgid "<strong>Your privacy policy</strong>"
+msgstr "<strong>Ihre Datenschutzerklärung</strong>"
+
+#. Found in description paragraph.
+msgid "The plugin stores no visitor data in WordPress. Its settings are one option (<code>lcff_settings</code>). To limit abuse of the identity and order-number checks, it keeps short-lived transients that hold keyed hashes of IP addresses, not the addresses. They expire on their own. Uninstalling the plugin removes the option and the transients."
+msgstr "Das Plugin speichert keine Besucherdaten in WordPress. Seine Einstellungen liegen in einer Option (<code>lcff_settings</code>). Um Missbrauch der Prüfungen von Identität und Bestellnummer einzuschränken, legt es kurzlebige Transienten an. Diese enthalten mit einem geheimen Schlüssel gebildete Hashwerte der IP-Adressen, nicht die Adressen selbst, und laufen von selbst ab. Beim Deinstallieren entfernt das Plugin die Option und die Transienten."
+
+#. Found in description paragraph.
+msgid "<strong>What WordPress stores</strong>"
+msgstr "<strong>Was WordPress speichert</strong>"
+
+#. Found in description paragraph.
+msgid "The chat registers itself with the WP Consent API as functional, so consent plugins can list the cookie. Because nothing is stored before a visitor chooses to use the chat, the plugin does not show a consent banner of its own."
+msgstr "Der Chat meldet sich bei der WP Consent API als funktional an, damit Plugins zur Einwilligungsverwaltung das Cookie aufführen können. Da nichts gespeichert wird, bevor ein Besucher den Chat bewusst nutzt, zeigt das Plugin kein eigenes Einwilligungsbanner."
+
+#. Found in description paragraph.
+msgid "On a multisite network, every site but the main site adds <code>_</code> and its site ID to the storage key names (the <code>lcff_logout</code> cookie keeps its name), so sites that share a domain keep separate chats."
+msgstr "In einem Multisite-Netzwerk hängt jede Website außer der Hauptwebsite <code>_</code> und ihre Website-ID an die Namen der Speicherschlüssel an (das Cookie <code>lcff_logout</code> behält seinen Namen). So bleiben die Chats von Websites, die sich eine Domain teilen, getrennt."
+
+#. Found in description paragraph.
+msgid "Nothing is stored until a visitor uses the chat: sends a message, continues a conversation from an email link, or, while logged in, opens the chat when the account already has conversations. Showing the bubble to a new visitor stores nothing. After that the chat stores:"
+msgstr "Gespeichert wird erst, wenn ein Besucher den Chat benutzt: eine Nachricht sendet, ein Gespräch über den Link in einer E-Mail fortsetzt oder den Chat als angemeldeter Besucher öffnet, wenn sein Konto schon Gespräche hat. Solange ein neuer Besucher nur den Chat-Button sieht, wird nichts gespeichert. Ab dann speichert der Chat:"
+
+#. Found in description paragraph.
+msgid "<strong>What the plugin stores in the browser</strong>"
+msgstr "<strong>Was das Plugin im Browser speichert</strong>"
+
+#. Found in description paragraph.
+msgid "FreeScout is software that you or your host operates, so its terms and privacy practices are yours. The plugin and the Website Chat module are by automaze.me. FreeScout's own project site is <a href=\"https://freescout.net\">freescout.net</a>."
+msgstr "FreeScout ist Software, die Sie selbst betreiben oder von Ihrem Hoster betreiben lassen. Bedingungen und Datenschutz dafür legen also Sie fest. Das Plugin und das Website-Chat-Modul stammen von automaze.me. Die Projektseite von FreeScout selbst ist <a href=\"https://freescout.net\">freescout.net</a>."
+
+#. Found in description paragraph.
+msgid "<strong>Who is behind it</strong>"
+msgstr "<strong>Wer dahintersteht</strong>"
+
+#. Found in description paragraph.
+msgid "If a secret is saved in the settings, your WordPress server signs the identity of a logged-in visitor, and the browser passes it to FreeScout when the visitor opens the chat: the WordPress user ID, display name and email address. If WooCommerce is active and a visitor enters an order number, your server looks the order up and the browser passes the order number, the order's email address and the customer's name to FreeScout, so your team sees which order the visitor means."
+msgstr "Ist in den Einstellungen ein geheimer Schlüssel gespeichert, signiert Ihr WordPress-Server die Identität eines angemeldeten Besuchers, und der Browser übermittelt sie an FreeScout, wenn der Besucher den Chat öffnet: die WordPress-Benutzer-ID, den Anzeigenamen und die E-Mail-Adresse. Ist WooCommerce aktiv und gibt ein Besucher eine Bestellnummer ein, sucht Ihr Server die Bestellung heraus, und der Browser übermittelt die Bestellnummer, die E-Mail-Adresse der Bestellung und den Namen des Kunden an FreeScout. So sieht Ihr Team, welche Bestellung der Besucher meint."
+
+#. Found in description paragraph.
+msgid "<strong>Logged-in visitors and orders</strong>"
+msgstr "<strong>Angemeldete Besucher und Bestellungen</strong>"
+
+#. Found in description paragraph.
+msgid "<strong>Calls from your WordPress server to your FreeScout server</strong>"
+msgstr "<strong>Anfragen von Ihrem WordPress-Server an Ihren FreeScout-Server</strong>"
+
+#. Found in description paragraph.
+msgid "Like any web server, your FreeScout server receives the visitor's IP address and browser user agent with each of these requests."
+msgstr "Wie jeder Webserver erhält Ihr FreeScout-Server bei jeder dieser Anfragen die IP-Adresse des Besuchers und die User-Agent-Zeichenfolge seines Browsers."
+
+#. Found in description paragraph.
+msgid "Showing the bubble to a new visitor sends nothing to FreeScout, and a conversation is created only when the visitor sends a message. A returning visitor with a stored chat token resumes the chat as the page loads. When a logged-in visitor opens the chat, the browser asks FreeScout whether the account already has conversations, which sends the signed account details (user ID, name and email address). Once a visitor has a conversation, the browser also talks to FreeScout to fetch replies, mark replies as read, download attachments, continue the chat from an email link and recognize a logged-in account. After a WordPress logout, the chat tells FreeScout to close that browser's chat, even before the panel is opened."
+msgstr "Solange ein neuer Besucher nur den Chat-Button sieht, wird nichts an FreeScout gesendet. Ein Gespräch wird erst erstellt, wenn der Besucher eine Nachricht sendet. Bei einem wiederkehrenden Besucher mit gespeichertem Chat-Token wird der Chat beim Laden der Seite fortgesetzt. Öffnet ein angemeldeter Besucher den Chat, fragt der Browser bei FreeScout ab, ob das Konto schon Gespräche hat, und sendet dabei die signierten Kontodaten (Benutzer-ID, Name und E-Mail-Adresse). Sobald ein Besucher ein Gespräch hat, verbindet sich der Browser außerdem mit FreeScout, um Antworten abzurufen, Antworten als gelesen zu markieren, Anhänge herunterzuladen, den Chat über den Link in einer E-Mail fortzusetzen und ein angemeldetes Konto zuzuordnen. Nach einer Abmeldung in WordPress lässt der Chat FreeScout den Chat dieses Browsers schließen, auch wenn das Chatfenster noch gar nicht geöffnet wurde."
+
+#. Found in description paragraph.
+msgid "When a visitor uses the chat, their browser talks directly to the FreeScout address you configured. The Website Chat module on that server (<a href=\"https://github.com/automaze-me/freescout-wordpresschat\">github.com/automaze-me/freescout-wordpresschat</a>) receives:"
+msgstr "Wenn ein Besucher den Chat nutzt, verbindet sich sein Browser direkt mit der FreeScout-Adresse, die Sie eingetragen haben. Das Website-Chat-Modul auf diesem Server (<a href=\"https://github.com/automaze-me/freescout-wordpresschat\">github.com/automaze-me/freescout-wordpresschat</a>) erhält:"
+
+#. Found in description paragraph.
+msgid "<strong>Calls from the visitor's browser to your FreeScout server</strong>"
+msgstr "<strong>Anfragen vom Browser des Besuchers an Ihren FreeScout-Server</strong>"
+
+#. Found in description paragraph.
+msgid "This plugin connects your website to a FreeScout help desk. FreeScout is free, self-hosted help desk software (<a href=\"https://freescout.net\">freescout.net</a>). You run the FreeScout server yourself, or someone you trust runs it for you, and you enter its address in Settings → Website Chat for FreeScout. The chat does not work without it, and no other service is involved: no chat provider, no analytics, no tracking."
+msgstr "Dieses Plugin verbindet Ihre Website mit einem FreeScout-Helpdesk. FreeScout ist kostenlose, selbst gehostete Helpdesk-Software (<a href=\"https://freescout.net\">freescout.net</a>). Sie betreiben den FreeScout-Server selbst, oder jemand, dem Sie vertrauen, betreibt ihn für Sie. Seine Adresse tragen Sie unter Einstellungen → Website Chat for FreeScout ein. Ohne diesen Server funktioniert der Chat nicht, und kein anderer Dienst ist beteiligt: kein Chat-Anbieter, keine Analyse, kein Tracking."
+
+#. Found in description paragraph.
+msgid "If you use WooCommerce, logged-in customers are recognized and visitors can enter an order number, so your team sees who they are talking to."
+msgstr "Mit WooCommerce ordnet der Chat angemeldete Kunden ihrem Konto zu, und Besucher können eine Bestellnummer angeben. So sieht Ihr Team, mit wem es schreibt."
+
+#. Found in description paragraph.
+msgid "<strong>What you control</strong>"
+msgstr "<strong>Was Sie einstellen können</strong>"
+
+#. Found in description paragraph.
+msgid "<strong>What your visitors see</strong>"
+msgstr "<strong>Was Ihre Besucher sehen</strong>"
+
+#. Found in description paragraph.
+msgid "Website Chat for FreeScout and the Website Chat module are made by automaze.me. They are not affiliated with the FreeScout team, and they are not FreeScout's own Live Chat module."
+msgstr "Website Chat for FreeScout und das Website-Chat-Modul stammen von automaze.me. Beide stehen in keiner Verbindung zum FreeScout-Team und sind nicht das Live-Chat-Modul von FreeScout selbst."
+
+#. Found in description paragraph.
+msgid "FreeScout is a free, self-hosted help desk. This plugin does not work on its own: it needs a FreeScout installation with the Website Chat module, which is available at <a href=\"https://github.com/automaze-me/freescout-wordpresschat\">github.com/automaze-me/freescout-wordpresschat</a>. Messages go straight from the visitor's browser to your FreeScout. They never pass through your WordPress site or any third-party chat service."
+msgstr "FreeScout ist ein kostenloser, selbst gehosteter Helpdesk. Dieses Plugin funktioniert nicht allein: Es braucht eine FreeScout-Installation mit dem Website-Chat-Modul, das unter <a href=\"https://github.com/automaze-me/freescout-wordpresschat\">github.com/automaze-me/freescout-wordpresschat</a> erhältlich ist. Die Nachrichten gehen direkt vom Browser des Besuchers an Ihr FreeScout. Über Ihre WordPress-Website oder einen fremden Chat-Dienst laufen sie nie."
+
+#. Found in description paragraph.
+msgid "Website Chat for FreeScout puts a chat bubble on your website. Visitors type a message, and it lands in your own <a href=\"https://freescout.net\">FreeScout</a> help desk as a normal conversation. Your team answers there, and the reply appears in the visitor's chat."
+msgstr "Website Chat for FreeScout fügt Ihrer Website einen Chat-Button hinzu. Besucher schreiben eine Nachricht, und sie kommt als normales Gespräch in Ihrem eigenen <a href=\"https://freescout.net\">FreeScout</a>-Helpdesk an. Ihr Team antwortet dort, und die Antwort erscheint im Chat des Besuchers."
+
+#. Found in description list item.
+msgid "Cookie <code>lcff_logout</code> (10 minutes): set by your WordPress site when a user logs out, so the chat closes the conversation in that browser. It is not tracking, and it is not set for anyone else."
+msgstr "Cookie <code>lcff_logout</code> (10 Minuten): wird von Ihrer WordPress-Website gesetzt, wenn sich ein Benutzer abmeldet, damit der Chat das Gespräch in diesem Browser beendet. Es dient nicht dem Tracking und wird für niemanden sonst gesetzt."
+
+#. Found in description list item.
+msgid "<code>sessionStorage</code> <code>lcff_page</code>: a per-tab setting for the page address feature, deleted when the tab closes."
+msgstr "<code>sessionStorage</code> <code>lcff_page</code>: eine Einstellung pro Tab für die Funktion zur Übermittlung der Seitenadresse. Beim Schließen des Tabs wird sie gelöscht."
+
+#. Found in description list item.
+msgid "<code>localStorage</code> <code>lcff_acct</code>: which account the conversation belongs to, so it does not carry over to another person."
+msgstr "<code>localStorage</code> <code>lcff_acct</code>: zu welchem Konto das Gespräch gehört, damit es nicht an eine andere Person übergeht."
+
+#. Found in description list item.
+msgid "<code>localStorage</code> <code>lcff_ask</code>: whether the chat has already asked for an email address."
+msgstr "<code>localStorage</code> <code>lcff_ask</code>: ob der Chat schon nach einer E-Mail-Adresse gefragt hat."
+
+#. Found in description list item.
+msgid "<code>localStorage</code> <code>lcff_seen</code>: the number of the last reply the visitor has seen."
+msgstr "<code>localStorage</code> <code>lcff_seen</code>: die Nummer der letzten Antwort, die der Besucher gesehen hat."
+
+#. Found in description list item.
+msgid "<code>localStorage</code> <code>lcff_token</code>: the random chat token that continues the conversation on other pages."
+msgstr "<code>localStorage</code> <code>lcff_token</code>: der zufällige Chat-Token, mit dem das Gespräch auf anderen Seiten weitergeht."
+
+#. Found in description list item.
+msgid "The \"Test connection\" button in the settings sends your Site ID and, once a secret is saved, a short-lived signed check that includes your website's address to FreeScout. It runs only when an administrator clicks it. The plugin makes no other request from your server to FreeScout."
+msgstr "Der Button „Verbindung testen“ in den Einstellungen sendet Ihre Website-ID an FreeScout und, sobald ein geheimer Schlüssel gespeichert ist, eine kurzlebige signierte Prüfung, die die Adresse Ihrer Website enthält. Das geschieht nur, wenn ein Administrator darauf klickt. Weitere Anfragen von Ihrem Server an FreeScout stellt das Plugin nicht."
+
+#. Found in description list item.
+msgid "A random chat token that identifies the conversation in the browser."
+msgstr "einen zufälligen Chat-Token, der das Gespräch im Browser kennzeichnet."
+
+#. Found in description list item.
+msgid "The path of the page the visitor is viewing (without query string or fragment), while a conversation is open, so your team sees where the visitor is."
+msgstr "den Pfad der Seite, die der Besucher gerade ansieht (ohne Abfrageparameter und Anker), solange ein Gespräch geöffnet ist, damit Ihr Team sieht, wo sich der Besucher befindet;"
+
+#. Found in description list item.
+msgid "An email address or order number, if the visitor enters one in the chat."
+msgstr "eine E-Mail-Adresse oder Bestellnummer, wenn der Besucher sie im Chat eingibt;"
+
+#. Found in description list item.
+msgid "The messages the visitor writes and the files they attach."
+msgstr "die Nachrichten, die der Besucher schreibt, und die Dateien, die er anhängt;"
+
+#. Found in description list item.
+msgid "Your privacy policy link, shown inside the chat."
+msgstr "Den Link zu Ihrer Datenschutzerklärung, angezeigt im Chat."
+
+#. Found in description list item.
+msgid "Pages where the bubble stays hidden, such as the checkout."
+msgstr "Seiten, auf denen der Chat-Button ausgeblendet bleibt, etwa die Kasse."
+
+#. Found in description list item.
+msgid "Working hours for each day of the week."
+msgstr "Servicezeiten für jeden Wochentag."
+
+#. Found in description list item.
+msgid "Team name, avatar, accent color, button color, position and welcome messages. A white ring around the button keeps it visible on a background of the same color."
+msgstr "Teamname, Avatar, Akzentfarbe, Button-Farbe, Position und Begrüßungsnachrichten. Ein weißer Ring um den Button hält ihn auf einem gleichfarbigen Hintergrund sichtbar."
+
+#. Found in description list item.
+msgid "The FreeScout address, site ID and secret."
+msgstr "Die FreeScout-Adresse, die Website-ID und den geheimen Schlüssel."
+
+#. Found in description list item.
+msgid "Your site's language. WordPress installs the plugin's translations from translate.wordpress.org, where anyone can help translate it."
+msgstr "Die Sprache Ihrer Website. WordPress installiert die Übersetzungen des Plugins von translate.wordpress.org, wo jeder beim Übersetzen helfen kann."
+
+#. Found in description list item.
+msgid "File attachments: images (JPEG, PNG, GIF, WebP) and PDF files."
+msgstr "Dateianhänge: Bilder (JPEG, PNG, GIF, WebP) und PDF-Dateien."
+
+#. Found in description list item.
+msgid "An email fallback. If nobody is online or the visitor leaves the page, they can leave an email address and your answer is sent there."
+msgstr "Antworten per E-Mail. Ist niemand online oder verlässt der Besucher die Seite, kann er eine E-Mail-Adresse hinterlassen, und Ihre Antwort geht dorthin."
+
+#. Found in description list item.
+msgid "Your working hours. Outside them the chat shows your away message instead."
+msgstr "Ihre Servicezeiten. Außerhalb davon zeigt der Chat stattdessen Ihre Abwesenheitsnachricht."
+
+#. Found in description list item.
+msgid "A chat bubble in the bottom right or bottom left corner, in your accent color or a button color of its own, with your team name and avatar."
+msgstr "Einen Chat-Button unten rechts oder unten links, in Ihrer Akzentfarbe oder einer eigenen Button-Farbe, mit Ihrem Teamnamen und Avatar."
+
+#. Found in description header.
+msgid "Privacy"
+msgstr "Datenschutz"
+
+#. Found in description header.
+msgid "External services"
+msgstr "Externe Dienste"
+
+#. Screenshot description.
+msgid "A website chat in FreeScout: your team answers it like any other conversation and chooses whether a reply goes to the chat or out by email."
+msgstr "Ein Website-Chat in FreeScout: Ihr Team beantwortet ihn wie jedes andere Gespräch und wählt, ob eine Antwort in den Chat geht oder per E-Mail verschickt wird."
+
+#. Screenshot description.
+msgid "The settings, part 2: team name, avatar, colors, position, welcome messages, pages without the chat and the privacy link."
+msgstr "Die Einstellungen, Teil 2: Teamname, Avatar, Farben, Position, Begrüßungsnachrichten, Seiten ohne Chat und der Link zur Datenschutzerklärung."
+
+#. Screenshot description.
+msgid "The settings, part 1: connect your FreeScout and set your working hours."
+msgstr "Die Einstellungen, Teil 1: FreeScout verbinden und Servicezeiten festlegen."
+
+#. Screenshot description.
+msgid "On a phone, the chat opens full screen."
+msgstr "Auf dem Smartphone öffnet sich der Chat im Vollbild."
+
+#. Screenshot description.
+msgid "Outside working hours, the chat shows your away message and asks where to send the answer."
+msgstr "Außerhalb der Servicezeiten zeigt der Chat Ihre Abwesenheitsnachricht und fragt, wohin die Antwort gehen soll."
+
+#. Screenshot description.
+msgid "The chat on a shop page: a visitor asks about an order, and your team's reply appears in the chat."
+msgstr "Der Chat auf einer Shop-Seite: Ein Besucher fragt nach einer Bestellung, und die Antwort Ihres Teams erscheint im Chat."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "Initial version."
+msgstr "Erste Version."
+
+#. Found in changelog list item.
+#, gp-priority: low
+msgid "First release on wordpress.org. Versions 0.1.x were published on GitHub under the name \"Live Chat for FreeScout\"; the settings carry over."
+msgstr "Erste Veröffentlichung auf WordPress.org. Die Versionen 0.1.x sind auf GitHub unter dem Namen „Live Chat for FreeScout“ erschienen; die Einstellungen werden übernommen."
