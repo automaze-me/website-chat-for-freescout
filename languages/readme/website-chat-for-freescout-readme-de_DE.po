@@ -231,19 +231,19 @@ msgstr "Der Button „Verbindung testen“ in den Einstellungen sendet deine Web
 
 #. Found in description list item.
 msgid "A random chat token that identifies the conversation in the browser."
-msgstr "einen zufälligen Chat-Token, der das Gespräch im Browser kennzeichnet."
+msgstr "Einen zufälligen Chat-Token, der das Gespräch im Browser kennzeichnet."
 
 #. Found in description list item.
 msgid "The path of the page the visitor is viewing (without query string or fragment), while a conversation is open, so your team sees where the visitor is."
-msgstr "den Pfad der Seite, die der Besucher gerade ansieht (ohne Abfrageparameter und Anker), solange ein Gespräch geöffnet ist, damit dein Team sieht, wo sich der Besucher befindet;"
+msgstr "Den Pfad der Seite, die der Besucher gerade ansieht (ohne Abfrageparameter und Anker), solange ein Gespräch geöffnet ist, damit dein Team sieht, wo sich der Besucher befindet."
 
 #. Found in description list item.
 msgid "An email address or order number, if the visitor enters one in the chat."
-msgstr "eine E-Mail-Adresse oder Bestellnummer, wenn der Besucher sie im Chat eingibt;"
+msgstr "Eine E-Mail-Adresse oder Bestellnummer, wenn der Besucher sie im Chat eingibt."
 
 #. Found in description list item.
 msgid "The messages the visitor writes and the files they attach."
-msgstr "die Nachrichten, die der Besucher schreibt, und die Dateien, die er anhängt;"
+msgstr "Die Nachrichten, die der Besucher schreibt, und die Dateien, die er anhängt."
 
 #. Found in description list item.
 msgid "Your privacy policy link, shown inside the chat."
